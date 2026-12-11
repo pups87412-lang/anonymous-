@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    width:640px;height:360px;overflow:hidden;position:relative;
+    background:#0d0e12;
+    font-family:'Segoe UI',system-ui,sans-serif;
+    display:flex;align-items:center;justify-content:center;
+  }
+  body::before{
+    content:"";position:absolute;top:-140px;right:-120px;
+    width:460px;height:460px;
+    background:radial-gradient(circle,rgba(255,122,0,.45),transparent 65%);
+    filter:blur(12px);
+  }
+  body::after{
+    content:"";position:absolute;bottom:-180px;left:-140px;
+    width:420px;height:420px;
+    background:radial-gradient(circle,rgba(255,122,0,.28),transparent 65%);
+    filter:blur(12px);
+  }
+  .grid{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:40px 40px;
+  }
+  .spark{
+    position:absolute;border-radius:50%;
+    background:#ff7a00;box-shadow:0 0 10px #ff7a00;
+    animation:float 6s ease-in-out infinite;
+  }
+  @keyframes float{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(-14px);opacity:1}}
+
+  .content{position:relative;z-index:2;text-align:center;width:100%}
+
+  .crowns{
+    display:flex;justify-content:center;gap:18px;
+    margin-bottom:14px;
+  }
+  .crown{
+    width:34px;height:34px;
+    color:#ffb45e;
+    filter:drop-shadow(0 0 10px rgba(255,122,0,.8));
+    animation:float 4s ease-in-out infinite;
+  }
+  .crown:nth-child(2){animation-delay:.4s;width:42px;height:42px;color:#ff7a00}
+  .crown:nth-child(3){animation-delay:.8s;width:26px;height:26px;color:#ffd18a}
+
+  .logo{
+    display:inline-flex;align-items:center;gap:14px;
+    font-size:56px;font-weight:900;letter-spacing:-2px;
+    margin-bottom:6px;
+  }
+  .mark{
+    width:64px;height:64px;border-radius:18px;
+    background:linear-gradient(135deg,#ff7a00,#ffb45e);
+    display:grid;place-items:center;color:#111;font-size:34px;
+    box-shadow:0 0 40px rgba(255,122,0,.65);
+  }
+  .name{color:#fff}
+  .name span{color:#ff7a00}
+
+  .nick{
+    font-size:20px;font-weight:800;letter-spacing:3px;
+    color:#ffb45e;text-transform:uppercase;
+    margin-top:4px;
+    text-shadow:0 0 14px rgba(255,122,0,.6);
+  }
+
+  .tag{
+    margin-top:12px;font-size:17px;color:#8b91a3;font-weight:600;
+    letter-spacing:2px;text-transform:uppercase;
+  }
+  .line{
+    margin:16px auto 0;width:200px;height:3px;border-radius:2px;
+    background:linear-gradient(90deg,transparent,#ff7a00,transparent);
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+
+  <div class="spark" style="width:6px;height:6px;top:60px;left:80px;animation-delay:0s"></div>
+  <div class="spark" style="width:4px;height:4px;top:270px;left:120px;animation-delay:1s"></div>
+  <div class="spark" style="width:8px;height:8px;top:100px;right:100px;animation-delay:.5s"></div>
+  <div class="spark" style="width:5px;height:5px;bottom:60px;right:160px;animation-delay:1.5s"></div>
+  <div class="spark" style="width:4px;height:4px;top:40px;left:320px;animation-delay:2s"></div>
+
+  <div class="content">
+    <div class="crowns">
+      <svg class="crown" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4 4 5-7 5 7 4-4v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
+      <svg class="crown" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4 4 5-7 5 7 4-4v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
+      <svg class="crown" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4 4 5-7 5 7 4-4v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
+    </div>
+
+    <div class="logo">
+      <div class="mark">◆</div>
+      <div class="name">v1zor<span>shop</span></div>
+    </div>
+
+    <div class="nick">@v1zor999</div>
+
+    <div class="tag">Голда · Буст · Standoff 2</div>
+    <div class="line"></div>
+  </div>
+</body>
+</html>
