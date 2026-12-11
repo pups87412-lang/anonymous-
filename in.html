@@ -38,39 +38,43 @@
 
   .content{position:relative;z-index:2;text-align:center;width:100%}
 
+  /* Короны */
   .crowns{
-    display:flex;justify-content:center;gap:18px;
-    margin-bottom:20px;
+    display:flex;justify-content:center;gap:10px;
+    margin-bottom:8px;
   }
   .crown{
-    width:34px;height:34px;
+    width:20px;height:20px;
     color:#ffb45e;
-    filter:drop-shadow(0 0 10px rgba(255,122,0,.8));
+    filter:drop-shadow(0 0 8px rgba(255,122,0,.8));
     animation:float 4s ease-in-out infinite;
   }
-  .crown:nth-child(2){animation-delay:.4s;width:42px;height:42px;color:#ff7a00}
-  .crown:nth-child(3){animation-delay:.8s;width:26px;height:26px;color:#ffd18a}
+  .crown:nth-child(2){animation-delay:.4s;width:26px;height:26px;color:#ff7a00}
+  .crown:nth-child(3){animation-delay:.8s;width:16px;height:16px;color:#ffd18a}
 
+  /* Логотип */
   .logo{
-    font-size:72px;font-weight:900;letter-spacing:-2px;
-    margin-bottom:8px;
+    font-size:38px;font-weight:900;letter-spacing:-1px;
+    margin-bottom:4px;
     color:#fff;
   }
   .logo span{color:#ff7a00}
 
+  /* Ник */
   .nick{
-    font-size:20px;font-weight:800;letter-spacing:3px;
+    font-size:13px;font-weight:800;letter-spacing:2px;
     color:#ffb45e;text-transform:uppercase;
-    margin-top:4px;
-    text-shadow:0 0 14px rgba(255,122,0,.6);
+    margin-top:2px;
+    text-shadow:0 0 10px rgba(255,122,0,.6);
   }
 
+  /* Подпись */
   .tag{
-    margin-top:12px;font-size:17px;color:#8b91a3;font-weight:600;
-    letter-spacing:2px;text-transform:uppercase;
+    margin-top:6px;font-size:11px;color:#8b91a3;font-weight:600;
+    letter-spacing:1.5px;text-transform:uppercase;
   }
   .line{
-    margin:16px auto 0;width:200px;height:3px;border-radius:2px;
+    margin:10px auto 0;width:120px;height:2px;border-radius:2px;
     background:linear-gradient(90deg,transparent,#ff7a00,transparent);
   }
 </style>
@@ -78,11 +82,11 @@
 <body>
   <div class="grid"></div>
 
-  <div class="spark" style="width:6px;height:6px;top:60px;left:80px;animation-delay:0s"></div>
-  <div class="spark" style="width:4px;height:4px;top:270px;left:120px;animation-delay:1s"></div>
-  <div class="spark" style="width:8px;height:8px;top:100px;right:100px;animation-delay:.5s"></div>
-  <div class="spark" style="width:5px;height:5px;bottom:60px;right:160px;animation-delay:1.5s"></div>
-  <div class="spark" style="width:4px;height:4px;top:40px;left:320px;animation-delay:2s"></div>
+  <div class="spark" style="width:4px;height:4px;top:60px;left:80px;animation-delay:0s"></div>
+  <div class="spark" style="width:3px;height:3px;top:270px;left:120px;animation-delay:1s"></div>
+  <div class="spark" style="width:6px;height:6px;top:100px;right:100px;animation-delay:.5s"></div>
+  <div class="spark" style="width:4px;height:4px;bottom:60px;right:160px;animation-delay:1.5s"></div>
+  <div class="spark" style="width:3px;height:3px;top:40px;left:320px;animation-delay:2s"></div>
 
   <div class="content">
     <div class="crowns">
